@@ -8,7 +8,6 @@
 [![Portfolio](https://img.shields.io/badge/portfolio-shanewas.com-1d4e9e?style=flat-square)](https://shanewas.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ahmedshanewas-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmedshanewas)
 [![X](https://img.shields.io/badge/X-@S__A__Nabil-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/S_A_Nabil)
-[![Open to senior roles](https://img.shields.io/badge/open%20to-senior%20roles%2C%20Tokyo%20or%20remote-b8322a?style=flat-square)](https://shanewas.com/#roles)
 
 ## About
 
@@ -16,7 +15,7 @@ My day job is SkyPDF: low-level PDF parsing and cryptographic signing in C++ and
 
 Outside work I build automation that has to survive the open internet: anti-bot systems, agents that run unattended for hours, and lately agents that can work a desktop with a real mouse and keyboard. The packages below are public, so you can read the source and install them.
 
-I'm authorized to work in Japan and open to senior backend, platform or automation roles in Tokyo or remote. The contact details are on [shanewas.com](https://shanewas.com/#contact).
+Contact details are on [shanewas.com](https://shanewas.com/#contact).
 
 ## Featured work
 
