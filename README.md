@@ -19,7 +19,7 @@ Contact details are on [shanewas.com](https://shanewas.com/#contact).
 |---|---|---|
 | **[agentic-stealth-browser](https://github.com/shanewas/agentic-stealth-browser)** | [![PyPI](https://img.shields.io/pypi/v/agentic-stealth-browser?style=flat-square&label=)](https://pypi.org/project/agentic-stealth-browser/) | Browser automation for AI agents that holds up against bot detection: consistent TLS, navigator, WebGL and Canvas fingerprints, human-like input, block detection with recovery, and an MCP server. MIT. |
 | **[edge-agent-bridge](https://github.com/shanewas/edge-agent-bridge)** | [![PyPI](https://img.shields.io/pypi/v/edge-agent-bridge?style=flat-square&label=)](https://pypi.org/project/edge-agent-bridge/) | Lets a script or an agent drive the Edge tab you already have open, so logins and VPN sessions survive. 9 ms median round trip, and a 50-action batch runs 7.9× faster than single calls. Local only, no telemetry, no dependencies. MIT. |
-| **[GhostScrape](https://ghostscrape.online)** | live | A hosted scraping API built on the stealth engine, with API keys, usage metering, quota billing and rotating proxies. I build and run it end to end. |
+| **[GhostScrape](https://ghostscrape.shanewas.com)** | live | A hosted scraping API built on the stealth engine, with API keys, usage metering, quota billing and rotating proxies. I build and run it end to end. |
 
 ## Libraries and tools
 
