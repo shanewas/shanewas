@@ -3,17 +3,13 @@
   <img alt="Shanewas Ahmed, backend systems engineer in Japan. PDF and digital-signature infrastructure in C++ and C#." src="https://raw.githubusercontent.com/shanewas/shanewas/main/assets/banner-light.png">
 </picture>
 
-**Backend systems engineer in Japan.** I build PDF and digital-signature infrastructure in C++ and C# at SkyCom (株式会社スカイコム), and open-source tools for AI agents in my own time.
+Software engineer in Miyazaki, Japan, with ten-plus years in C# and .NET. I maintain agent-browser-bridge, an MCP server that gives coding agents control of your real Edge or Chrome tabs, published on PyPI and in the browser stores. I have merged work into dotnet/roslyn, and most of my projects here are tools I wanted for my own workflow.
 
 [![Portfolio](https://img.shields.io/badge/portfolio-shanewas.com-1d4e9e?style=flat-square)](https://shanewas.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ahmedshanewas-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmedshanewas)
 [![X](https://img.shields.io/badge/X-@S__A__Nabil-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/S_A_Nabil)
 
 ## About
-
-My day job is SkyPDF: low-level PDF parsing and cryptographic signing in C++ and C# on RHEL, plus the WebAPI, RPM packaging and CI/CD around it. I tracked one API bottleneck through the stack and doubled its production throughput. The My Number Card signing work became a patent, filed jointly with SkyCom in 2025.
-
-Outside work I build automation that has to survive the open internet: anti-bot systems, agents that run unattended for hours, and lately agents that can work a desktop with a real mouse and keyboard. The packages below are public, so you can read the source and install them.
 
 Contact details are on [shanewas.com](https://shanewas.com/#contact).
 
@@ -40,7 +36,7 @@ Smaller repos: [rpm-package](https://github.com/shanewas/rpm-package) (an RPM pa
 ## Experience
 
 **SkyCom Corporation (株式会社スカイコム)**, software engineer, 2022 to now, Japan<br>
-Core developer on SkyPDF, the PDF library and signing infrastructure, in C++ and C# on RHEL. I designed the WebAPI for signing, rendering and conversion, built the RPM packaging and CI/CD pipeline, removed an API bottleneck for a 2× production throughput gain, and filed [JP 2025-169170 A](https://www.j-platpat.inpit.go.jp/) on electronic signatures with the My Number Card.
+Core developer on SkyPDF, the PDF library and signing infrastructure, in C++ and C# on RHEL. I designed the WebAPI for signing, rendering and conversion, built the RPM packaging and CI/CD pipeline, removed an API bottleneck for a 2× production throughput gain. I am named as an inventor on a Japanese patent that came out of this work.
 
 **Ferntech Solutions**, software architect and project manager, 2019 to 2021, Bangladesh<br>
 Architected AIW Core, a hyper-automation platform deployed to five major banks, and the automation studio on top of it for desktop (Electron) and web, sharing one engine. Led a team of five from requirements to release.
@@ -50,7 +46,6 @@ Started it while at BRAC University. ERP systems and Unity3D game prototypes for
 
 ## Research and recognition
 
-- **Patent:** [JP 2025-169170 A](https://www.j-platpat.inpit.go.jp/), an electronic signature system using the My Number Card. Japan Patent Office, filed 2025 with SkyCom.
 - **IEEE, 2019:** [Alzheimer's prediction with a CNN on OCT retinal images](https://ieeexplore.ieee.org/document/9306649).
 - **East West University Journal, 2018:** an Arduino crop and fertilizer recommendation system.
 - **Hackathon:** 1st place, National Hackathon, IDEB Bangladesh, 2014.
