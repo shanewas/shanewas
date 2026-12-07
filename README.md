@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shanewas/shanewas/main/assets/banner-dark.png">
-  <img alt="Shanewas Ahmed, software engineer in Miyazaki, Japan, with ten-plus years in C# and .NET." src="https://raw.githubusercontent.com/shanewas/shanewas/main/assets/banner-light.png">
+  <img alt="Shanewas Ahmed, software engineer in Miyazaki, Japan. I design software and its architecture, and build it in C# and .NET." src="https://raw.githubusercontent.com/shanewas/shanewas/main/assets/banner-light.png">
 </picture>
 
 Software engineer in Miyazaki, Japan, with ten-plus years in C# and .NET. I maintain agent-browser-bridge, an MCP server that gives coding agents control of your real Edge or Chrome tabs, published on PyPI and in the browser stores. I have merged work into dotnet/roslyn, and most of my projects here are tools I wanted for my own workflow.
